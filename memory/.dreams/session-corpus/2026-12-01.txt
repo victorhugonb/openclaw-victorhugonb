@@ -1,0 +1,4 @@
+[main/sessions/main/0ecfcf76-8b48-44de-8f1f-85636afd3852#L23] User: Hola, ¿estás funcionando?
+[main/sessions/main/0ecfcf76-8b48-44de-8f1f-85636afd3852#L26] User: Hola, ¿estás funcionando?
+[main/sessions/main/0ecfcf76-8b48-44de-8f1f-85636afd3852#L28] User: Hola, ¿estás funcionando?
+[main/sessions/main/0ecfcf76-8b48-44de-8f1f-85636afd3852#L39] Assistant: ¡Sí, estoy funcionando! Soy tu nuevo asistente. ¿Cómo te gustaría llamarme? Mi estilo: directo y tranquilo, con 🦊.
